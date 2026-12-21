@@ -4,6 +4,9 @@ The version in `package.json` is the one shown at the bottom of the app. Version
 [semantic versioning](https://semver.org): while the app is in `0.x`, a new feature raises the
 middle number and a fix raises the last one. Each release is a git tag (`v0.8.1`).
 
+## 0.17.2 — 2026-12-21
+- Dependencies are up to date: Next.js 16.5.3, React 19.3.1, the OpenAI client, the icons (lucide-react), sharp, and the tools for styling, linting and tests (Tailwind, typescript-eslint, Vitest, Playwright). typescript-eslint brings a minimatch without its two denial-of-service and pattern-escaping flaws, so the dependency audit finds nothing at all. Nothing changes in the app.
+
 ## 0.17.1 — 2026-12-21
 - **Security update**: Next.js 16.3.8 → 16.4.6, which fixes two critical flaws that let anyone run code on the server (one through image optimization with SVG files, one through `use cache` functions) and a denial of service through Server Actions. cross-spawn and vite (used only for linting and tests) and zod (used by the OpenAI client) are updated too, so the dependency audit has no high or critical finding left.
 - A new workflow re-enables the scheduled ones twice a month, so GitHub doesn't switch the weekly evaluation off after 60 days without a commit.
