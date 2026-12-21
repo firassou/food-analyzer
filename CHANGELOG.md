@@ -4,6 +4,10 @@ The version in `package.json` is the one shown at the bottom of the app. Version
 [semantic versioning](https://semver.org): while the app is in `0.x`, a new feature raises the
 middle number and a fix raises the last one. Each release is a git tag (`v0.8.1`).
 
+## 0.17.1 — 2026-12-21
+- **Security update**: Next.js 16.3.8 → 16.4.6, which fixes two critical flaws that let anyone run code on the server (one through image optimization with SVG files, one through `use cache` functions) and a denial of service through Server Actions. cross-spawn and vite (used only for linting and tests) and zod (used by the OpenAI client) are updated too, so the dependency audit has no high or critical finding left.
+- A new workflow re-enables the scheduled ones twice a month, so GitHub doesn't switch the weekly evaluation off after 60 days without a commit.
+
 ## 0.17.0 — 2026-10-17
 - **A new look, "Verdant Glass"**: emerald and teal on cool slate, with a soft green glow at the top of every screen, in light and dark. Medicine Mode keeps its own calm, clinical teal. The home has a new headline, a gradient scan button and a greeting chip.
 - **New icons and a new app icon**: one consistent icon family throughout, and a new LabelSight mark (scan brackets around a check) for the home screen, the browser tab and the installed app.
